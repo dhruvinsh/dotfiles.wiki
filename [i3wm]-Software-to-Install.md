@@ -30,3 +30,10 @@ git clone https://github.com/daniruiz/flat-remix &&
 mkdir -p ~/.icons && cp -r flat-remix/Flat-Remix* ~/.icons/ &&  
 >below command only works for gnome ubuntu not for i3. in i3 lxappearance required  
 >gsettings set org.gnome.desktop.interface icon-theme "Flat-Remix-Blue"
+
+## Setting up Teamviewer
+cd .utils/
+curl -LO https://download.teamviewer.com/download/linux/teamviewer_amd64.deb
+sudo dpkg -i teamviewer_amd64.deb
+sudo apt -f install
+cd ..
