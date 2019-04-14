@@ -3,7 +3,7 @@ sudo apt update
 sudo apt upgrade
 
 ## Installing packages and desktop environment
-sudo apt install git i3 feh fonts-powerline curl make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl emacs25 lxappereance redshift lm-sensors arandr net-tools scrot rxvt-unicode neofetch ranger tmux
+sudo apt install git i3 feh fonts-powerline curl make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl emacs25 lxappearance redshift lm-sensors arandr net-tools scrot rxvt-unicode neofetch ranger tmux
 
 ## Git change default editor
 git config --global core.editor "vim"
