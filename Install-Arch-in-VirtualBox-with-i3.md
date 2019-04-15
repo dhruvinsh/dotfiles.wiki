@@ -112,7 +112,7 @@ reboot
 
 ### i3 installation in virtual box
 ```
-sudo pacman -S xorg xorg-apps xorg-xinit i3 playerctl xf86-video-vesa xf86-input-libinput xf86-input-vmmouse xf86-video-fbdev xf86-video-vmware
+sudo pacman -S xorg xorg-apps xorg-xinit i3 playerctl xf86-video-vesa xf86-input-libinput xf86-input-vmmouse xf86-video-fbdev xf86-video-vmware dmenu
 ```
 now update the .xinitrc with 'exec i3'
 ```
