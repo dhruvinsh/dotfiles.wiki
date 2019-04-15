@@ -114,4 +114,11 @@ reboot
 ```
 sudo pacman -S xorg xorg-apps xorg-xinit i3 playerctl xf86-video-vesa xf86-input-libinput xf86-input-vmmouse xf86-video-fbdev xf86-video-vmware
 ```
->now update the .xinitrc with 'exec i3'
+now update the .xinitrc with 'exec i3'
+```
+echo "exec i3" >> ~/.xinitrc
+```
+Auto login to i3 session, run below command one time
+```
+printf 'if [[ ! $DISPLAY && $XDG_VTNR -eq 1 ]]; then\n  exec startx\nfi' >> .bash_profile
+```
