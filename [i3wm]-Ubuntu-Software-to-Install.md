@@ -39,3 +39,20 @@ curl -LO https://download.teamviewer.com/download/linux/teamviewer_amd64.deb
 sudo dpkg -i teamviewer_amd64.deb
 sudo apt -f install
 cd ..
+
+# Bare Ubuntu additional packages
+```
+fonts-liberation libappindicator3-1 libauthen-sasl-perl libdata-dump-perl \
+libencode-locale-perl libfile-basedir-perl libfile-desktopentry-perl \
+libfile-listing-perl libfile-mimeinfo-perl libfont-afm-perl \
+libhtml-form-perl libhtml-format-perl libhtml-parser-perl \
+libhtml-tagset-perl libhtml-tree-perl libhttp-cookies-perl \
+libhttp-daemon-perl libhttp-date-perl libhttp-message-perl \
+libhttp-negotiate-perl libindicator3-7 libio-html-perl \
+libio-socket-ssl-perl libipc-system-simple-perl liblwp-mediatypes-perl \
+liblwp-protocol-https-perl libmailtools-perl libnet-dbus-perl \
+libnet-http-perl libnet-smtp-ssl-perl libnet-ssleay-perl libtie-ixhash-perl \
+libtimedate-perl libtry-tiny-perl liburi-perl libwww-perl \
+libwww-robotrules-perl libx11-protocol-perl libxml-parser-perl \
+libxml-twig-perl libxml-xpathengine-perl perl-openssl-defaults xdg-utils
+```
