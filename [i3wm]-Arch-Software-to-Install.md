@@ -73,5 +73,26 @@ cd polybar
 makepkg -si
 ```
 
+## rxvt-unicode-pixbuf
+```
+git clone https://aur.archlinux.org/rxvt-unicode-pixbuf.git
+cd rxvt-unicode-pixbuf
+makepkg -si
+```
+
 ## Git change default editor
+```
 git config --global core.editor "vim"
+```
+
+## Spacemacs Issue:
+```
+Solution for undo-tree failed to install.
+This is not a bug in Spacemacs per se but I figured people would want the solution.
+
+In ~/.emacs.d/init.el, at the top, I added
+
+(setq gnutls-algorithm-priority "NORMAL:-VERS-TLS1.3")
+
+and it solved my problems. Thanks to https://www.reddit.com/r/emacs/comments/cdei4p/failed_to_download_gnu_archive_bad_request/ for the pointer.
+```
